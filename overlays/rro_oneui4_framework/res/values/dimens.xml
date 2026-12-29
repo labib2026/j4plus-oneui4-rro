@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="chooser_corner_radius">26.0dp</dimen>
+    <dimen name="config_dialogCornerRadius">26.0dp</dimen>
+    <dimen name="dialog_corner_radius">26.0dp</dimen>
+    <dimen name="sem_button_corner_radius">22.0dp</dimen>
+    <dimen name="sem_caption_menu_popup_radius">26.0dp</dimen>
+    <dimen name="sem_hover_popup_corner_radius">26.0dp</dimen>
+</resources>
