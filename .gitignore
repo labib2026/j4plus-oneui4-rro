@@ -1,0 +1,12 @@
+# Proprietary APKs and ROM backups
+*.apk
+*.img
+*.tar
+*.md5
+*.zip
+*.idsig
+base_j4plus/
+donor_oneui4_sys/
+work/
+work_sysui/
+work_framework/
