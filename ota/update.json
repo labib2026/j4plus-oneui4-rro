@@ -1,0 +1,26 @@
+{
+  "version": "1.0",
+  "filename": "OneUI4_Framework_RRO_TWRP_Install_v1.0.zip",
+  "size_bytes": 15150,
+  "sha256": "1b2e558b71b10c66e3128c6d3f65cb9d59b2403ad136180ac2fed4e870db9018",
+  "url": "https://github.com/labib2026/j4plus-oneui4-rro/releases/download/v1.0/OneUI4_Framework_RRO_TWRP_Install_v1.0.zip",
+  "changelog": "Initial One UI 4 v1.0 static RRO pack for Galaxy J4+ (Android 10 / API 29): 200-220 ms framework window transitions with smooth cubic easing, 26dp rounded dialogs/share sheets, plus companion One UI 4 Launcher RRO (177 verified API-29-safe dimens/colors/anims).",
+  "components": [
+    {
+      "name": "One UI 4 Framework Overlay",
+      "package": "com.labib.rro.oneui4framework",
+      "filename": "OneUI4_Framework_RRO_TWRP_Install_v1.0.zip",
+      "size_bytes": 15150,
+      "sha256": "1b2e558b71b10c66e3128c6d3f65cb9d59b2403ad136180ac2fed4e870db9018",
+      "url": "https://github.com/labib2026/j4plus-oneui4-rro/releases/download/v1.0/OneUI4_Framework_RRO_TWRP_Install_v1.0.zip"
+    },
+    {
+      "name": "One UI 4 Launcher Overlay",
+      "package": "com.labib.rro.oneui4launcher",
+      "filename": "OneUI4_Launcher_RRO_TWRP_Install_v1.0.zip",
+      "size_bytes": 27744,
+      "sha256": "d9de3e2fb99033d8142a7ed7749e28b791964e0034370297b17fc6a650fb83b8",
+      "url": "https://github.com/labib2026/j4plus-oneui4-rro/releases/download/v1.0/OneUI4_Launcher_RRO_TWRP_Install_v1.0.zip"
+    }
+  ]
+}
